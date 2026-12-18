@@ -1,0 +1,14 @@
+all_scopes: false
+checking_base_sha: c3bce1b828b23a77adee6811889cf4f94ece221c
+previous_check_retries: []
+previous_failed_batches: []
+pull_requests:
+  - number: 10933
+    scopes:
+      - frontend
+  - number: 10935
+    scopes:
+      - frontend
+queue_base_sha: c3bce1b828b23a77adee6811889cf4f94ece221c
+scopes:
+  - frontend
