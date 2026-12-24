@@ -1,0 +1,12 @@
+pull_request_rules:
+- actions:
+    update: {}
+  conditions:
+  - base=20261224200838/test_update_action_on_closed_pr_deleted_branch/main
+  name: update
+- actions:
+    merge: {}
+  conditions:
+  - base=20261224200838/test_update_action_on_closed_pr_deleted_branch/main
+  - label=merge
+  name: merge
