@@ -1,0 +1,6 @@
+queue_rules:
+- batch_size: 2
+  merge_conditions:
+  - status-success=continuous-integration/fake-ci
+  merge_method: squash
+  name: default
